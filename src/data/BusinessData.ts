@@ -1,0 +1,26 @@
+export const business = {
+  name: "Rikki Hurst Beauty",
+  tagline: "Glow Up. Show Up. Feel Like You.",
+  subtagline: "Sarnia's Platinum Spray Tan Artist and professional makeup artist. Custom tans tailored to your skin tone — because every glow is different.",
+  phone: "+1",
+  phoneDisplay: "📞 DM to Book",
+  bookingEmail: "rh.beauty@outlook.com",
+  city: "Sarnia, ON",
+  address: "Sarnia, ON (Mobile Service)",
+  instagram: "https://instagram.com/rikkihurstbeauty",
+  facebook: "https://facebook.com/RikkiHurstBeauty",
+  hours: "By Appointment · DM on Instagram or Facebook",
+  rating: "5.0",
+  reviewCount: "17+",
+  services: [
+    { id: "spray-tan", name: "Custom Spray Tan", description: "A perfectly matched tan blended to your natural skin tone. Whether you want a sun-kissed glow or deep bronzed colour, Rikki customizes every session for flawless results.", image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80", price: "DM for Pricing" },
+    { id: "bridal-tan", name: "Bridal Spray Tan", description: "Look absolutely stunning on your wedding day. Rikki specializes in bridal tans that photograph beautifully and last through your entire celebration.", image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80", price: "DM for Pricing" },
+    { id: "makeup-artist", name: "Makeup Artistry", description: "Professional makeup for weddings, events, photoshoots and special occasions. Soft glam, bold looks or natural — Rikki brings out your best.", image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800&q=80", price: "DM for Pricing" },
+    { id: "event-package", name: "Tan + Makeup Package", description: "Get the complete glow-up. Book a spray tan and makeup session together for the ultimate pre-event transformation.", image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=800&q=80", price: "DM for Pricing" },
+  ],
+  reviews: [
+    { name: "Amanda C.", text: "Rikki Hurst Beauty for sure! I had never had a spray tan before my wedding and she was incredibly knowledgeable and amazing. I looked and felt absolutely beautiful.", rating: 5 },
+    { name: "Jess M.", text: "She's an absolute gem! She makes you feel so comfortable during the process. Her tans are always perfectly even and last so long. I will never go anywhere else.", rating: 5 },
+    { name: "Brittany K.", text: "Rikki did my makeup for my wedding and I cried when I saw myself. She listened to everything I wanted and delivered. 100% recommend to every bride in Sarnia.", rating: 5 },
+  ],
+}
